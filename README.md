@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile.svg" alt="Mohamed Ali Abuelyazeed, Data Scientist and AI Automation, based in Egypt" width="100%">
+<img src="assets/intro.svg" alt="Mohamed Ali Abuelyazeed, Data Scientist and AI Automation, based in Egypt" width="100%">
 
 <br>
 

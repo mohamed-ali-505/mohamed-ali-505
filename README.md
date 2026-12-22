@@ -1,46 +1,67 @@
-<!-- Header Section -->
 <div align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="90"/>
 
-  ## Hi, I'm Mohamed Ali
-  **Data Analyst | Python | SQL | Visualization**
+<img src="assets/banner.svg" alt="Mohamed Ali Abuelyazeed, Data Scientist and AI Automation, based in Egypt" width="100%">
 
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
+<br>
+
+<img src="assets/typing.svg" alt="Data Scientist, AI Automation" width="720">
+
+<br>
+
+<a href="https://www.linkedin.com/in/mohamed-ali505/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
+<a href="mailto:mohamed.abuelyazeed0@gmail.com"><img src="assets/btn-gmail.svg" alt="Email" height="42"></a>&nbsp;
+<a href="https://mohamed-ali.mountain-egy.site"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="42"></a>
+
 </div>
 
 ---
 
-## 🛠️ Core Languages & Tools
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40"/>
-  <img src="https://img.icons8.com/color/48/000000/numpy.png" width="40" height="40"/> <!-- NumPy -->
-  <img src="https://img.icons8.com/color/48/000000/matplotlib.png" width="40" height="40"/> <!-- Matplotlib -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/>
-  <img src="https://img.icons8.com/fluency/48/000000/microsoft-excel-2019.png" width="40" height="40"/> <!-- Excel -->
-  <img src="https://img.icons8.com/color/48/power-bi.png" width="40" height="40"/> <!-- Power BI -->
-</p>
+## About me
+
+Hi, I'm **Mohamed**, an engineer from Egypt working with data and AI.
+
+- **Machine learning:** I build models that help a business decide what to do next, and I check them on data they have not seen.
+- **AI agents and automation:** I connect language models to APIs, databases and n8n, and keep important decisions in fixed, tested rules.
+- **Full applications:** I take an idea from raw data to a working app, and I use AI tools like Claude Code to build faster.
+- **Background:** Communications engineering, then data analysis with Python, SQL and Power BI.
 
 ---
 
-## 📚 Other Knowledge (Not core focus)
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40"/>
-</p>
+<div align="center">
+
+## My stack
+
+<img src="assets/icons/python.svg" alt="Python" title="Python" width="54" height="54">
+<img src="assets/icons/scikitlearn.svg" alt="Scikit-learn" title="Scikit-learn" width="54" height="54">
+<img src="assets/icons/pandas.svg" alt="Pandas" title="Pandas" width="54" height="54">
+<img src="assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="54" height="54">
+<img src="assets/icons/jupyter.svg" alt="Jupyter" title="Jupyter" width="54" height="54">
+<img src="assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="54" height="54">
+<img src="assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="54" height="54">
+<img src="assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="54" height="54">
+<img src="assets/icons/streamlit.svg" alt="Streamlit" title="Streamlit" width="54" height="54">
+<img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="54" height="54">
+<br>
+<img src="assets/icons/langgraph.svg" alt="LangGraph" title="LangGraph" width="54" height="54">
+<img src="assets/icons/n8n.svg" alt="n8n" title="n8n" width="54" height="54">
+<img src="assets/icons/modelcontextprotocol.svg" alt="MCP" title="MCP" width="54" height="54">
+<img src="assets/icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="54" height="54">
+<img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="54" height="54">
+<img src="assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="54" height="54">
+<img src="assets/icons/csharp.svg" alt="C#" title="C#" width="54" height="54">
+<img src="assets/icons/git.svg" alt="Git" title="Git" width="54" height="54">
+<img src="assets/icons/github.svg" alt="GitHub" title="GitHub" width="54" height="54">
+<img src="assets/icons/linux.svg" alt="Linux" title="Linux" width="54" height="54">
+
+</div>
 
 ---
 
-## 🌐 Connect with me
-<p align="left">
-  <a href="https://www.linkedin.com/in/mohamed-ali505/" target="blank">
-    <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
-    <a href="mailto:mano.chero@gmail.com" target="_blank" style="text-decoration:none;">
-  <img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail" width="40" height="40"/>
-  </a>
-</p>
+<div align="center">
+
+## What I build
+
+<img src="assets/card-ml.svg" alt="Machine learning: models that learn from past data and are tested on data they have not seen" width="49%">
+<img src="assets/card-ai.svg" alt="AI agents and automation: agents that read a request, act through real tools, and hand over when needed" width="49%">
+
+</div>
